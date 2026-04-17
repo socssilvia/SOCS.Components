@@ -1,0 +1,23 @@
+﻿@import "tailwindcss";
+
+/* Preline UI */
+@source "../node_modules/preline/dist/*.js";
+@source "../Layout/**/*.html";
+@import "../node_modules/preline/variants.css";
+
+/* Plugins */
+@plugin "@tailwindcss/forms";
+
+/* Preline Themes */
+@import "../node_modules/preline/css/themes/theme.css";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-socs-primary: #343744;
+    --color-socs-dark-grey: #20222B;
+    --color-socs-secondary: #B9C0E8;
+    --color-socs-dark-purple: #400AB3;
+    --color-socs-dark-purple-60: #8D6CD1;
+    --color-socs-dark-purple-40: #B39DE1;
+}
